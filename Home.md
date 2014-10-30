@@ -1,5 +1,9 @@
 Welcome to the brackets-arduino wiki!
 
+This project based on [Arduino IDE 3rd party hardware specification](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5---3rd-party-Hardware-specification). Most of alternatives is actually have hardcoded commands to compile and upload.
+
+This project need to be split to the hardware processing library and brackets plugin.
+
 ## [platform support](platforms)
 
 
@@ -7,4 +11,3 @@ Welcome to the brackets-arduino wiki!
 
  * https://github.com/ivankravets/platformio
  * https://github.com/amperka/ino
-
