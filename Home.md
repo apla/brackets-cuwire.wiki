@@ -11,3 +11,4 @@ This project need to be split to the hardware processing library and brackets pl
 
  * https://github.com/ivankravets/platformio
  * https://github.com/amperka/ino
+ * https://github.com/joshmarinacci/ElectronIDE/blob/master/serial.js
