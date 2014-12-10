@@ -6,9 +6,11 @@ This project need to be split to the hardware processing library and brackets pl
 
 ## [platform support](platforms)
 
+ * [pure nodejs stk500 protocol](https://www.npmjs.org/package/stk500)
 
 ## [alternatives](alternatives)
 
  * https://github.com/ivankravets/platformio
  * https://github.com/amperka/ino
  * https://github.com/joshmarinacci/ElectronIDE/blob/master/serial.js
+ * https://github.com/AdamMagaluk/leo
