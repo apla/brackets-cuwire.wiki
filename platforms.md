@@ -11,3 +11,7 @@ https://github.com/mbedmicro/mbed
 ## ATtiny
 
 https://code.google.com/p/arduino-tiny/
+
+## STM32
+
+http://www.rogerclark.net/stm32f103-and-maple-maple-mini-with-arduino-1-5-x-ide/
