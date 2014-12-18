@@ -16,3 +16,8 @@ https://code.google.com/p/arduino-tiny/
 
  * http://www.rogerclark.net/stm32f103-and-maple-maple-mini-with-arduino-1-5-x-ide/
  * https://github.com/MakerLabMe/STM32_Arduino_Cores
+
+## ESP8266
+
+ * http://www.esp8266.com/viewtopic.php?f=12&t=806
+ * https://github.com/Karang/Ardunet
