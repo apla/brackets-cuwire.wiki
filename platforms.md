@@ -16,6 +16,7 @@ https://code.google.com/p/arduino-tiny/
 
  * http://www.rogerclark.net/stm32f103-and-maple-maple-mini-with-arduino-1-5-x-ide/
  * https://github.com/MakerLabMe/STM32_Arduino_Cores
+ * https://github.com/Ell-i/Runtime/tree/master/stm32/variants
 
 ## ESP8266
 
