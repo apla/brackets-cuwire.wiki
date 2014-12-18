@@ -20,4 +20,7 @@ https://code.google.com/p/arduino-tiny/
 ## ESP8266
 
  * http://www.esp8266.com/viewtopic.php?f=12&t=806
- * https://github.com/Karang/Ardunet
+ * https://github.com/Karang/Ardunet (http://www.esp8266.com/viewtopic.php?f=8&t=241&start=30)
+ * https://github.com/thesamprice/esp8266_arduino
+
+ESP8266 power consumption http://www.esp8266.com/viewtopic.php?f=8&t=716
