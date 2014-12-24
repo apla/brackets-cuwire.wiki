@@ -1,4 +1,4 @@
-## MSP430 arduino integration:
+## MSP430 arduino integration - try [this](https://gist.github.com/apla/48d6613e614f57cbdec8):
 
  * http://www.panstamp.com
  * http://forum.arduino.cc/index.php?topic=267356.0
