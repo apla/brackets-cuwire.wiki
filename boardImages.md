@@ -1,0 +1,1 @@
+[due vector pinout](http://forum.arduino.cc/index.php?topic=132130.0)
