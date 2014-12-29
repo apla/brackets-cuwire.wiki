@@ -26,3 +26,13 @@ https://code.google.com/p/arduino-tiny/
  * https://github.com/thesamprice/esp8266_arduino
 
 ESP8266 power consumption http://www.esp8266.com/viewtopic.php?f=8&t=716
+
+## teensy
+
+http://www.pjrc.com/teensy/teensyduino.html
+
+## PIC32
+
+https://github.com/chipKIT32/chipKIT32-MAX
+
+additional platforms from: http://embedxcode.weebly.com
