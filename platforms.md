@@ -34,5 +34,7 @@ http://www.pjrc.com/teensy/teensyduino.html
 ## PIC32
 
 https://github.com/chipKIT32/chipKIT32-MAX
+http://chipkit.net/started/install-chipkit-software/installing-mpide-mac-os/
 
+## more
 additional platforms from: http://embedxcode.weebly.com
