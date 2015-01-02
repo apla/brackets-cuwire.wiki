@@ -16,3 +16,5 @@ This project need to be split to the hardware processing library and brackets pl
  * https://github.com/AdamMagaluk/leo
 
 ## [board images](boardImages)
+
+## [clang static analyzer](http://clang-analyzer.llvm.org)
