@@ -17,5 +17,5 @@ This project need to be split to the hardware processing library and brackets pl
 
 ## [board images](boardImages)
 
-## [IDE autocompletion]()
+## [Autocompletion]
 ## [clang static analyzer](http://clang-analyzer.llvm.org)
