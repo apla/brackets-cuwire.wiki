@@ -18,6 +18,8 @@ I created test environment using node-libclang, processed `ino` file and Arduino
 
 Code below produce some understandable and good looking output, but at this time external function prototypes from *.h not found in output.
 
+[all files](https://gist.github.com/apla/d2ad1baf74629aa34b0d)
+
 ``` javascript
 
 var libclang = require('libclang');
@@ -91,5 +93,35 @@ tu.cursor.visitChildren(function (parent) {
 index.dispose();
 //tu.dispose();
 
+```
+
+prototype of `analogRead` is declared between lines 115 and 150 of `Arduino.h`, but nothing found
+
+```
+
+bitClear 501 { filename: '/Applications/devel/Arduino.app/Contents/Java/hardware/arduino/avr/cores/arduino/Arduino.h',
+  line: 105,
+  column: 9 }
+bitWrite 501 { filename: '/Applications/devel/Arduino.app/Contents/Java/hardware/arduino/avr/cores/arduino/Arduino.h',
+  line: 106,
+  column: 9 }
+_NOP 501 { filename: '/Applications/devel/Arduino.app/Contents/Java/hardware/arduino/avr/cores/arduino/Arduino.h',
+  line: 110,
+  column: 9 }
+bit 501 { filename: '/Applications/devel/Arduino.app/Contents/Java/hardware/arduino/avr/cores/arduino/Arduino.h',
+  line: 115,
+  column: 9 }
+analogInPinToBit 501 { filename: '/Applications/devel/Arduino.app/Contents/Java/hardware/arduino/avr/cores/arduino/Arduino.h',
+  line: 150,
+  column: 9 }
+PROGMEM 502 { filename: '/Applications/devel/Arduino.app/Contents/Java/hardware/arduino/avr/cores/arduino/Arduino.h',
+  line: 154,
+  column: 23 }
+PROGMEM 502 { filename: '/Applications/devel/Arduino.app/Contents/Java/hardware/arduino/avr/cores/arduino/Arduino.h',
+  line: 155,
+  column: 23 }
+PROGMEM 502 { filename: '/Applications/devel/Arduino.app/Contents/Java/hardware/arduino/avr/cores/arduino/Arduino.h',
+  line: 156,
+  column: 23 }
 
 ```
