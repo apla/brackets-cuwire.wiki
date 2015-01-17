@@ -5,19 +5,20 @@
 
 --------------------------------------------
 
+### nodejs:
+
+ * https://github.com/tbehrsin/node-llvm
+ * https://github.com/tjfontaine/node-libclang - best one, not working
+
+--------------------------------------------
+
+
 ### python:
 
  * https://mikeash.com/pyblog/friday-qa-2014-01-24-introduction-to-libclang.html — good one!
  * http://szelei.me/code-generator/ — good one!
 
 -------------------------------------------
-
-### nodejs:
-
- * https://code.google.com/p/node-llvm/source/browse/kharon/node-libclang/package.json — seems outdated
- * https://github.com/tjfontaine/node-libclang - best one
-
---------------------------------------------
 
 ### notes:
 
