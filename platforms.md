@@ -4,6 +4,10 @@
  * http://forum.arduino.cc/index.php?topic=267356.0
  * https://github.com/panStamp/panstamp/wiki/First%20steps
 
+## nRF51822
+
+https://github.com/RedBearLab/nRF51822-Arduino
+
 ## MBED micro
 
 https://github.com/mbedmicro/mbed
