@@ -39,3 +39,5 @@ http://chipkit.net/started/install-chipkit-software/installing-mpide-mac-os/
 ## more
 makefiles: https://github.com/TimReset/arduino-cmake
 additional platforms from: http://embedxcode.weebly.com
+
+https://github.com/mikaelpatel/Cosa
