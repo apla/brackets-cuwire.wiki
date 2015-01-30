@@ -1,5 +1,7 @@
 ---
+
 permalink: autocompletion
+
 ---
 
 ## Autocompletion
