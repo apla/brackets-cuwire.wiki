@@ -1,8 +1,8 @@
 ---
-layout: post
+layout: wiki
 title:  "Features: Autocompletion"
 category: features
-permalink: /features/autocompletion/
+permalink: Autocompletion/
 ---
 
 ## Autocompletion

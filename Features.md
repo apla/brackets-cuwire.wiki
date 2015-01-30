@@ -1,7 +1,7 @@
 ---
-layout: post
+layout: wiki
 title:  "IDE features"
-permalink: features/
+permalink: Features/
 ---
 
 ## Features

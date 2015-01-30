@@ -1,7 +1,7 @@
 ---
-layout: post
+layout: wiki
 category: platforms
-permalink: /platforms/rfduino
+permalink: PlatformsRFduino/
 ---
 
 

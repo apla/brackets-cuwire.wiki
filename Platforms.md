@@ -1,3 +1,11 @@
+---
+layout: wiki
+category: platforms
+permalink: Platforms/
+---
+
+
+
 ## MSP430 arduino integration - try [this](https://gist.github.com/apla/48d6613e614f57cbdec8) or [this](https://github.com/panStamp/panstamp/tree/master/arduino-1.5/arduino-1.5_patch/hardware/panstamp/msp430):
 
  * http://www.panstamp.com
