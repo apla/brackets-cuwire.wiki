@@ -1,3 +1,7 @@
+---
+permalink: autocompletion
+---
+
 ## Autocompletion
 
 Arduino IDE will get code completion and error check using [eclipse's CDT](https://github.com/ricardojlrufino/cplus-libparser).
