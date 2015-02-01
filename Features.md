@@ -1,7 +1,7 @@
 ---
-layout: wiki
+layout: wiki-gui-page
 title:  "IDE features"
-permalink: Features/
+permalink: /gui/Features/
 ---
 
 ## Features

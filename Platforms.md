@@ -1,7 +1,6 @@
 ---
-layout: wiki
-category: platforms
-permalink: Platforms/
+layout: wiki-gui-page
+permalink: /gui/Platforms/
 ---
 
 

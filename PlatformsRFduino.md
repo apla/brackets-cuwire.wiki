@@ -1,7 +1,6 @@
 ---
-layout: wiki
-category: platforms
-permalink: PlatformsRFduino/
+layout: wiki-gui-page
+permalink: /gui/PlatformsRFduino/
 ---
 
 

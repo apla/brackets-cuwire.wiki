@@ -1,8 +1,8 @@
 ---
-layout: wiki
+layout: wiki-gui-page
 title:  "Features: Autocompletion Links"
 category: features
-permalink: AutocompletionLinks/
+permalink: /gui/AutocompletionLinks/
 ---
 
 

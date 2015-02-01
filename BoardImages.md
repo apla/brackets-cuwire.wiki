@@ -1,3 +1,9 @@
+---
+layout: wiki-gui-page
+permalink: /gui/BoardImages/
+---
+
+
 some time ago I've added some board images for IDE.
 but those images suitable for web and useless in GUI.
 
