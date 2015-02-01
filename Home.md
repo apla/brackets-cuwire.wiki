@@ -1,7 +1,9 @@
 ---
+
 layout: wiki-gui-page
 title:  "GUI pages"
 permalink: /gui/
+
 ---
 
 
@@ -11,18 +13,17 @@ This project based on [Arduino IDE 3rd party hardware specification](https://git
 
 This project need to be split to the hardware processing library and brackets plugin.
 
-## [platform support](platforms)
+## [platform support](Platforms)
 
  * [pure nodejs stk500 protocol](https://www.npmjs.org/package/stk500)
 
-## [alternatives](alternatives)
+## [alternatives](Alternatives)
 
  * https://github.com/ivankravets/platformio
  * https://github.com/amperka/ino
  * https://github.com/joshmarinacci/ElectronIDE/blob/master/serial.js
  * https://github.com/AdamMagaluk/leo
 
-## [board images](boardImages)
+## [board images](BoardImages)
 
 ## [Autocompletion](Autocompletion)
-## [clang static analyzer](http://clang-analyzer.llvm.org)
