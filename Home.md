@@ -17,6 +17,8 @@ cuwire plugin require to have installed:
 
 ## Install
 
+TODO
+
 ## Features
 
 ### IDE features
@@ -27,17 +29,13 @@ cuwire plugin require to have installed:
 
 #### Symbol navigation for current file
 
-TODO: image
-
-#### Symbol navigation for current file
-
-TODO: image
+![Symbol navigation](feature-symbol-navigation.png)
 
 ### Code build features -> see at cuwire wiki
 
 ### Serial port monitor
 
-![Serial Monitor](feature-serial-monitor.png)
+![Serial monitor](feature-serial-monitor.png)
 
 ## [board images](BoardImages)
 
