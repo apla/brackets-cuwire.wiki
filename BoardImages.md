@@ -1,6 +1,8 @@
 ---
+
 layout: wiki-gui-page
 permalink: /gui/BoardImages/
+
 ---
 
 
