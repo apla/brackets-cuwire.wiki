@@ -23,7 +23,7 @@ cuwire plugin require to have installed:
 
 #### Inline editor at cursor position (Brackets QuickEdit)
 
-TODO: image
+![QuickEdit](feature-quick-edit.png)
 
 #### Symbol navigation for current file
 
@@ -37,7 +37,7 @@ TODO: image
 
 ### Serial port monitor
 
-TODO: image
+![Serial Monitor](feature-serial-monitor.png)
 
 ## [board images](BoardImages)
 
