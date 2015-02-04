@@ -19,25 +19,7 @@ cuwire plugin require to have installed:
 
 TODO
 
-## Features
-
-### IDE features
-
-#### Inline editor at cursor position (Brackets QuickEdit)
-
-![QuickEdit](feature-quick-edit.png)
-
-#### Symbol navigation for current file
-
-![Symbol navigation](feature-symbol-navigation.png)
-
-### Code build features -> see at cuwire wiki
-
-### Serial port monitor
-
-![Serial monitor](feature-serial-monitor.png)
-
-## [board images](BoardImages)
+## [Features](Features)
 
 ## Upcoming
 
