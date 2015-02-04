@@ -6,24 +6,55 @@ permalink: /gui/
 
 ---
 
+# cuwire plugin for brackets
 
-Welcome to the brackets-arduino wiki!
+## Requirements
 
-This project based on [Arduino IDE 3rd party hardware specification](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5---3rd-party-Hardware-specification). Most of alternatives is actually have hardcoded commands to compile and upload.
+cuwire plugin require to have installed:
 
-This project need to be split to the hardware processing library and brackets plugin.
+ * [Arduino IDE 1.5 or later](http://arduino.cc/en/Main/Software)
+ * [Brackets](http://brackets.io)
 
-## [platform support](Platforms)
+## Install
 
- * [pure nodejs stk500 protocol](https://www.npmjs.org/package/stk500)
+## Features
 
-## [alternatives](Alternatives)
+### IDE features
 
- * https://github.com/ivankravets/platformio
- * https://github.com/amperka/ino
- * https://github.com/joshmarinacci/ElectronIDE/blob/master/serial.js
- * https://github.com/AdamMagaluk/leo
+#### Inline editor at cursor position (Brackets QuickEdit)
+
+TODO: image
+
+#### Symbol navigation for current file
+
+TODO: image
+
+#### Symbol navigation for current file
+
+TODO: image
+
+### Code build features -> see at cuwire wiki
+
+### Serial port monitor
+
+TODO: image
 
 ## [board images](BoardImages)
 
-## [Autocompletion](Autocompletion)
+## Upcoming
+
+### [libclang](Autocompletion)
+
+ * Code completion
+ * Better syntax highlight
+
+### Library management interface
+
+### Hardware platform management
+
+### Using examples
+
+### Board images usability
+
+ * Show pin
+ * Show bus pins (UART, SPI, I2C and other)
