@@ -17,6 +17,9 @@ cuwire plugin require to have installed:
 
 ## Install
 
+Click on the lego icon on right panel and open Brackets plugin manager.
+Then enter `cuwire` in the search field and press install.
+
 ![install plugin]({{ site.baseurl }}/images/brackets-plugin-install.png)
 
 After installation, you'll see round orange icon on brackets sidebar.
