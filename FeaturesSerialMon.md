@@ -26,3 +26,8 @@ binary upload
 
 This feature helps me very much when watching program output in Apple's `Console.app`
 
+### Port connection will be terminated before sketch upload
+
+If you have serial monitor connected before sketch upload connection will be terminated
+so your upload won't fail. In future you will have preference to control this behaviour.
+
