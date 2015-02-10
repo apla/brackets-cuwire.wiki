@@ -1,7 +1,9 @@
 ---
+
 layout: wiki-gui-page
 title:  "IDE features"
 permalink: /gui/Features/
+
 ---
 
 ## Features
