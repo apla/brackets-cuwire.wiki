@@ -1,0 +1,28 @@
+---
+layout: wiki-gui-page
+title:  "Features: Serial Monitor"
+permalink: /gui/FeaturesSerialMon/
+---
+
+## Serial monitor
+
+Usable serial monitor is one of most important features of this project.
+
+![Serial monitor](feature-serial-monitor.png)
+
+### Port selector
+
+Port selector control is shared between serial monitor and main cuwire panel. It allows to see:
+
+ * Arduino board name (if board have native USB connection)
+ * USB <=> UART manufacturer name (more descriptive than just a port names)
+
+### Automatic baud selection
+
+If sketch contains code with `Serial.open` command, then baudrate automatically selected after
+binary upload
+
+### Marks for connect, disconnect and at any time when user wants
+
+This feature helps me very much when watching program output in Apple's `Console.app`
+
