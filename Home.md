@@ -38,7 +38,7 @@ section of documentation
 
 ## Upcoming
 
-### [libclang](Autocompletion)
+### [libclang](FeaturesCompletion)
 
  * Code completion
  * Better syntax highlight

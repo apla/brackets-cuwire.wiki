@@ -18,7 +18,7 @@ permalink: /gui/Features/
 
 ### Code build features -> see at cuwire wiki
 
-### Serial port monitor
+### [Serial port monitor](FeaturesSerialMon)
 
 ![Serial monitor](feature-serial-monitor.png)
 
@@ -54,7 +54,7 @@ Searchable examples
 Search and add libraries without IDE reload
 
 ### IDE features
-[Code completion](Autocompletion), compilation errors highlight in code
+[Code completion](FeatureCompletion), compilation errors highlight in code
 
 ### External programmer support
 
