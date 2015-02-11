@@ -17,6 +17,8 @@ cuwire plugin require to have installed:
 
 ## Install
 
+>Proxy users can install latest release from [releases page](https://github.com/apla/brackets-cuwire/releases)
+
 Click on the lego icon on right panel and open Brackets plugin manager.
 Then enter `cuwire` in the search field and press install.
 
