@@ -10,9 +10,9 @@ permalink: /gui/Features/
 
 ### IDE features
 
-#### Inline editor at cursor position (Brackets QuickEdit)
+#### Inline editor at cursor position — use Control+E (Cmd+E on Mac)
 
-![QuickEdit](feature-quick-edit.png)
+![QuickEdit](brackets-cuwire-quick-edit.gif)
 
 #### Symbol navigation for current file
 
@@ -20,9 +20,13 @@ permalink: /gui/Features/
 
 ### Code build features -> see at cuwire wiki
 
+#### Multiple cursors — use Control+B (Cmd+B on Mac)
+
+![QuickEdit](feature-multiple-cursors.gif)
+
 ### [Serial port monitor](FeaturesSerialMon)
 
-![Serial monitor](feature-serial-monitor.png)
+![Serial monitor](brackets-cuwire-serial-monitor.gif)
 
 ## [board images](BoardImages)
 
