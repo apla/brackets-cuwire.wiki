@@ -10,7 +10,7 @@ permalink: /gui/Features/
 
 ### IDE features
 
-#### Inline editor at cursor position — use Control+E (Cmd+E on Mac)
+#### Inline editor at cursor position — use <span class="key">Control</span>+<span class="key">E</span> (<span class="key">⌘</span>+<span class="key">E</span> on Mac)
 
 ![QuickEdit](brackets-cuwire-quick-edit.gif)
 
@@ -20,7 +20,7 @@ permalink: /gui/Features/
 
 ### Code build features -> see at cuwire wiki
 
-#### Multiple cursors — use Control+B (Cmd+B on Mac)
+#### Multiple cursors — use <span class="key">Control</span>+<span class="key">B</span> (<span class="key">⌘</span>+<span class="key">B</span> on Mac)
 
 ![QuickEdit](feature-multiple-cursors.gif)
 
