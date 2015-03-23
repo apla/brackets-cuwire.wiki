@@ -1,0 +1,62 @@
+g.cuwire text {
+	fill: white;
+}
+
+g.cuwire rect {
+	fill: green;
+	stroke: gray;
+}
+
+g.cuwire.gnd rect {
+	fill: black;
+	stroke: gray;
+}
+
+g.cuwire.digital rect {
+	fill: #065598;
+	stroke: gray;
+}
+
+g.cuwire.analog rect {
+	fill: #980698;
+	stroke: gray;
+}
+
+g.cuwire.spi rect {
+	fill: #31dcfc;
+	stroke: gray;
+}
+
+
+g.cuwire.i2c rect {
+	fill: #ff9a25;
+	stroke: gray;
+}
+
+g.cuwire.pcint rect {
+	fill: #ffffcc;
+	stroke: gray;
+}
+
+g.cuwire.pcint text, g.cuwire.spi text, g.cuwire.i2c text {
+	fill: #454343;
+}
+
+g.cuwire.power rect {
+	fill: red;
+	stroke: gray;
+}
+
+g.cuwire.reset rect {
+	fill: white;
+	stroke: gray;
+}
+
+g.cuwire.reset text {
+	fill: black;
+}
+
+g.cuwire line {
+	stroke: #9d5b5b;
+	stroke-linecap: round;
+}
