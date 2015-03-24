@@ -33,7 +33,7 @@ function createSVGNode (doc, nodeName, attrs) {
 // TODO: remove that
 var pitch;
 var fontSize;
-var rotated = false;
+var rotated = 0;
 
 function drawLabels (svgDoc, pinSelector, side, labels) {
 	if (labels.constructor !== Array) {
@@ -53,7 +53,7 @@ function drawLabels (svgDoc, pinSelector, side, labels) {
 
 	var g = createSVGNode (svgDoc, "g", {
 		class: 'cuwire',
-		transform: "rotate("+(rotated ? -90 : 0)+" "+pinX+" "+pinY+")",
+		transform: "rotate("+rotated+" "+pinX+" "+pinY+")",
 		// x: pinX+10,
 		// y: pinY,
 		// "font-size": fontSize,
@@ -120,6 +120,11 @@ function drawLabels (svgDoc, pinSelector, side, labels) {
 	svgDoc.documentElement.setAttribute (
 		'width',
 		svgBBox.width
+	);
+
+	svgDoc.documentElement.setAttribute (
+		'height',
+		svgBBox.height
 	);
 
 }
@@ -255,15 +260,15 @@ function showLabels (exclude) {
 			var refPin0CP = nodeCentralPoint (refPin0);
 			var refPin1CP = nodeCentralPoint (refPin1);
 
-			var deltaX = Math.abs (refPin0CP.x - refPin1CP.x);
-			var deltaY = Math.abs (refPin0CP.y - refPin1CP.y);
+			var deltaX = refPin0CP.x - refPin1CP.x;
+			var deltaY = refPin0CP.y - refPin1CP.y;
 
-			pitch = deltaY;
-			if (deltaX > deltaY) {
-				rotated = true;
-				pitch = deltaX;
+			pitch = Math.abs (deltaY);
+			if (Math.abs (deltaX) > Math.abs (deltaY)) {
+				rotated = (deltaX === Math.abs (deltaX) ? 180 : 0) - 90;
+				pitch = Math.abs (deltaX);
 			} else {
-				rotated = false;
+				rotated = deltaY === Math.abs (deltaY) ? 180 : 0;
 			}
 
 			fontSize = pitch * .75;
