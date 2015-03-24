@@ -1,0 +1,48 @@
+{
+	"cuwire": {
+		"meta": {
+			"reference": ["connector9", "connector8"],
+			"labelOffsetMulX": 1
+		}
+	},
+	"connector9": {
+		"side": "left",
+		"fn": {
+			"power": "VCC"
+		}
+	},
+	"connector8": {
+		"side": "left",
+		"fn": {
+			"digital": "P1.0",
+			"analog": "A0",
+			"led": "LED1"
+		}
+	},
+	"connector7": {
+		"side": "left",
+		"fn": {
+			"digital": "P1.1",
+			"analog": "A1",
+			"uart": "TXD"
+		}
+	},
+	"connector19": {
+		"side": "right",
+		"fn": {
+			"gnd": "GND"
+		}
+	},
+	"connector18": {
+		"side": "right",
+		"fn": {
+			"xtal": "XIN"
+		}
+	},
+	"connector17": {
+		"side": "right",
+		"fn": {
+			"xtal": "XOUT"
+		}
+	}
+}

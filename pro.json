@@ -1,156 +1,140 @@
 {
+	"cuwire": {
+		"meta": {
+			"reference": ["connector25", "connector26"],
+			"labelOffsetMulX": 1
+		}
+	},
 	"connector20": {
-		"left": true,
-		"functions": [{
-			"title": "A5",
-			"class": "analog"
-		}, {
-			"title": "SCL",
-			"class": "i2c"
-		}]
+		"side": "left",
+		"fn": {
+			"analog": "A5",
+			"i2c": "SCL"
+		}
 	},
 	"connector21": {
-		"left": true,
-		"functions": [{
-		"title": "A4",
-		"class": "analog"
-	}, {
-		"title": "SDA",
-		"class": "i2c"
-	}]},"connector25": {"right": true, "functions": [{
-		"title": "RAW",
-		"class": "power"
-	}]},
-
-	"connector26": {"right": true, "functions": [{
-		"title": "GND",
-		"class": "gnd"
-	}]},
-	"connector27": {"right": true, "functions": [{
-		"title": "RST",
-		"class": "reset"
-	}]},
-	"connector28": {"right": true, "functions": [{
-		"title": "VCC",
-		"class": "power"
-	}]},
-
-	"connector29": {"right": true, "functions": [{
-		"title": "17",
-		"class": "digital"
-	}, {
-		"title": "A3",
-		"class": "analog"
-	}, {
-		"title": "PCINT11",
-		"class": "pcint"
-	}, {
-		"title": "ADC3",
-		"class": "adc"
-	}]},
-	"connector30": {"right": true, "functions": [{
-		"title": "16",
-		"class": "digital"
-	}, {
-		"title": "A2",
-		"class": "analog"
-	}, {
-		"title": "PCINT10",
-		"class": "pcint"
-	}, {
-		"title": "ADC2",
-		"class": "adc"
-	}]},
-	"connector31": {"right": true, "functions": [{
-		"title": "15",
-		"class": "digital"
-	}, {
-		"title": "A1",
-		"class": "analog"
-	}, {
-		"title": "PCINT9",
-		"class": "pcint"
-	}, {
-		"title": "ADC1",
-		"class": "adc"
-	}]},
-	"connector32": {"right": true, "functions": [{
-		"title": "14",
-		"class": "digital"
-	}, {
-		"title": "A0",
-		"class": "analog"
-	}, {
-		"title": "PCINT8",
-		"class": "pcint"
-	}, {
-		"title": "ADC0",
-		"class": "adc"
-	}]},
-
-	"connector33": {"right": true, "functions": [{
-		"title": "13",
-		"class": "digital"
-	}, {
-		"title": "SCK",
-		"class": "spi"
-	}, {
-		"title": "PCINT5",
-		"class": "pcint"
-	}]},
-	"connector34": {"right": true, "functions": [{
-		"title": "12",
-		"class": "digital"
-	}, {
-		"title": "MISO",
-		"class": "spi"
-	}, {
-		"title": "PCINT4",
-		"class": "pcint"
-	}]},
-	"connector35": {"right": true, "functions": [{
-		"title": "11",
-		"class": "digital"
-	}, {
-		"title": "MOSI",
-		"class": "spi"
-	}, {
-		"title": "PCINT3",
-		"class": "pcint"
-	}]},
-	"connector36": {"right": true, "functions": [{
-		"title": "10",
-		"class": "digital"
-	}, {
-		"title": "SS",
-		"class": "spi"
-	}, {
-		"title": "PCINT2",
-		"class": "pcint"
-	}]},
-
-
-	"connector37": {"left":true,  "functions": [{
-		"title": "9",
-		"class": "digital"
-	}, {
-		"title": "PCINT1",
-		"class": "pcint"
-	}]},
-	"connector38": {"left":true,  "functions": [{
-		"title": "8",
-		"class": "digital"
-	}, {
-		"title": "PCINT0",
-		"class": "pcint"
-	}]},
-	"connector39": {"left":true,  "functions": [{
-		"title": "7",
-		"class": "digital"
-	}]},
-	"connector40": {"left":true,  "functions": [{
-		"title": "6",
-		"class": "digital"
-	}]}
+		"side": "left",
+		"fn": {
+			"analog": "A4",
+			"i2c": "SDA"
+		}
+	},
+	"connector25": {
+		"side": "right",
+		"fn": {
+			"power": "RAW"
+		}
+	},
+	"connector26": {
+		"side": "right",
+		"fn": {
+			"gnd": "GND"
+		}
+	},
+	"connector27": {
+		"side": "right",
+		"fn": {
+			"reset": "RST"
+		}
+	},
+	"connector28": {
+		"side": "right",
+		"fn": {
+			"power": "VCC"
+		}
+	},
+	"connector29": {
+		"side": "right",
+		"fn": {
+			"digital": "17",
+			"analog": "A3",
+			"pcint": "PCINT11",
+			"adc": "ADC3"
+		}
+	},
+	"connector30": {
+		"side": "right",
+		"fn": {
+			"digital": "16",
+			"analog": "A2",
+			"pcint": "PCINT10",
+			"adc": "ADC2"
+		}
+	},
+	"connector31": {
+		"side": "right",
+		"fn": {
+			"digital": "15",
+			"analog": "A1",
+			"pcint": "PCINT9",
+			"adc": "ADC1"
+		}
+	},
+	"connector32": {
+		"side": "right",
+		"fn": {
+			"digital": "14",
+			"analog": "A0",
+			"pcint": "PCINT8",
+			"adc": "ADC0"
+		}
+	},
+	"connector33": {
+		"side": "right",
+		"fn": {
+			"digital": "13",
+			"spi": "SCK",
+			"pcint": "PCINT5"
+		}
+	},
+	"connector34": {
+		"side": "right",
+		"fn": {
+			"digital": "12",
+			"spi": "MISO",
+			"pcint": "PCINT4"
+		}
+	},
+	"connector35": {
+		"side": "right",
+		"fn": {
+			"digital": "11",
+			"spi": "MOSI",
+			"pcint": "PCINT3"
+		}
+	},
+	"connector36": {
+		"side": "right",
+		"fn": {
+			"digital": "10",
+			"spi": "SS",
+			"pcint": "PCINT2"
+		}
+	},
+	"connector37": {
+		"side": "left",
+		"fn": {
+			"digital": "9",
+			"pcint": "PCINT1"
+		}
+	},
+	"connector38": {
+		"side": "left",
+		"fn": {
+			"digital": "8",
+			"pcint": "PCINT0"
+		}
+	},
+	"connector39": {
+		"side": "left",
+		"fn": {
+			"digital": "7"
+		}
+	},
+	"connector40": {
+		"side": "left",
+		"fn": {
+			"digital": "6"
+		}
+	}
 }
-

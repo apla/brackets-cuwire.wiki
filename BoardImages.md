@@ -21,7 +21,16 @@ Currently board pin labels have some _imperfections_.
 
 <link type="text/css" href="embed.css"/>
 <script type="text/javascript" src="embed.js"></script>
-<object data="pro.svg" type="image/svg+xml" style="height: 340px; margin: 0px 50px;">
+
+<div>
+
+<select id="boardId" onchange="boardChanged()">
+<option value="pro">Arduino pro mini</option>
+<option value="lpmsp430g2553">Launchpad MSP430G2</option>
+</select>
+</div>
+
+<object id="boardImage" data="pro.svg" type="image/svg+xml" style="height: 340px; margin: 0px 50px;">
 	<!--img src="yourfallback.jpg" /-->
 </object>
 <div>
