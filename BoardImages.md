@@ -19,8 +19,8 @@ Licensing is also suitable — seems those images is CC-BA.
 
 Currently board pin labels have some _imperfections_.
 
-<link type="text/css" href="embed.css"/>
-<script type="text/javascript" src="embed.js"></script>
+<link type="text/css" href="../boards/embed.css"/>
+<script id="cuwire-pinout" type="text/javascript" src="../boards/embed.js"></script>
 <script type="text/javascript" src="form.js"></script>
 
 <div>
@@ -29,10 +29,14 @@ Currently board pin labels have some _imperfections_.
 <option value="pro">Arduino pro mini</option>
 <option value="lpmsp430g2553">Launchpad MSP430G2</option>
 <option value="RFduino">RFduino</option>
+<option value="uno">Arduino Uno</option>
+<option value="nano">Arduino nano</option>
+<option value="teensy31">Teensy 3.1</option>
 </select>
+
 </div>
 
-<object id="boardImage" data="pro.svg" type="image/svg+xml" style="height: 340px; margin: 0px 50px;">
+<object id="boardImage" data="../boards/boards/pro.svg" type="image/svg+xml" style="height: 340px; margin: 0px 50px;">
 	<!--img src="yourfallback.jpg" /-->
 </object>
 <div>
@@ -73,7 +77,7 @@ TODO:
 
 ### Other boards
 
-RFduino also have board image for fritzing. Licensing is unknown — https://goddess-gate.com/projects/en/arduino/rfduinofritzing
+RFduino also have [board image for fritzing](https://goddess-gate.com/projects/en/arduino/rfduinofritzing). Licensing is CC-BY-SA. I slightly modified pin headers and color (green => black).
 
 ------------------------------
 
