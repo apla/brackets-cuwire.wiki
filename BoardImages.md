@@ -19,8 +19,8 @@ Licensing is also suitable — seems those images is CC-BA.
 
 Currently board pin labels have some _imperfections_.
 
-<link type="text/css" href="../boards/embed.css"/>
-<script id="cuwire-pinout" type="text/javascript" src="../boards/embed.js"></script>
+<link type="text/css" href="/boards/embed.css"/>
+<script id="cuwire-pinout" type="text/javascript" src="/boards/embed.js"></script>
 <script type="text/javascript" src="form.js"></script>
 
 <div>
