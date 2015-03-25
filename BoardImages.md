@@ -15,6 +15,10 @@ Seems fritzing have [board images I want](https://github.com/fritzing/fritzing-p
 with correct pins as svg objects, with xml descriptions and so on.
 Licensing is also suitable — seems those images is CC-BA.
 
+### [Github project](https://github.com/cuwire/pinout)
+
+Fork and generate your own! Detailed guide will be available soon.
+
 ### Playground for some example boards
 
 Currently board pin labels have some _imperfections_.
