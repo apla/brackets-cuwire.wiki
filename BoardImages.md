@@ -36,6 +36,7 @@ Currently board pin labels have some _imperfections_.
 <option value="uno">Arduino Uno</option>
 <option value="nano">Arduino nano</option>
 <option value="teensy31">Teensy 3.1</option>
+<option value="esp8266">esp8266</option>
 </select>
 
 </div>
