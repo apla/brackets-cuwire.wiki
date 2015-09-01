@@ -24,7 +24,7 @@ Fork and generate your own! Detailed guide will be available soon.
 Currently board pin labels have some _imperfections_.
 
 <link type="text/css" href="/boards/embed.css"/>
-<script id="cuwire-pinout" type="text/javascript" src="/boards/embed.js"></script>
+<script id="cuwire-pinout-script" type="text/javascript" src="/boards/embed.js"></script>
 <script type="text/javascript" src="form.js"></script>
 
 <div>
@@ -37,11 +37,12 @@ Currently board pin labels have some _imperfections_.
 <option value="nano">Arduino nano</option>
 <option value="teensy31">Teensy 3.1</option>
 <option value="esp8266">esp8266</option>
+<option value="maple_mini">Maple Mini</option>
 </select>
 
 </div>
 
-<object id="boardImage" data="../boards/boards/pro.svg" type="image/svg+xml" style="height: 340px; margin: 0px 50px;">
+<object id="cuwire-pinout-image" data="../boards/boards/pro.svg" type="image/svg+xml" style="width: 100%; margin: 0px 50px;">
 	<!--img src="yourfallback.jpg" /-->
 </object>
 <div>
@@ -56,6 +57,7 @@ Currently board pin labels have some _imperfections_.
 	<input type="checkbox" name="pin" id="hide-pin" checked="true"/><label for="hide-pin">Hide MCU pin number</label>
 	</div>
 	<button onclick="showLabels(getFormFields(this.parentNode)); return false;">Render labels</button>
+	<button id="open-for-save" disabled="true" onclick="showSaveable(); return false;">Open in new window</button>
 </form>
 </div>
 
